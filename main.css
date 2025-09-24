@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #000;
+  padding: 30px;
+  border-radius: 6px;
+  text-align: center;
+  width: 350px;
+}
+
+/* Input va button */
+.input-box {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.send-btn {
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+/* Counter */
+.counter-box {
+  background: #222;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px #000;
+}
+
+.counter-box button {
+  background: none;
+  border: none;
+  color: #ddd;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.counter-box .number {
+  font-size: 40px;
+  font-weight: bold;
+  color: #c62828; /* qizil rang */
+}
+
+/* Color select */
+.color-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 24px;
+}
+
+.color-box input[type="color"] {
+  width: 50px;
+  height: 30px;
+  border: 3px solid #999;
+  border-radius: 4px;
+  cursor: pointer;
+}
